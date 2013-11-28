@@ -1,6 +1,6 @@
 |Problem|Status|
 |-------|------|
-|Evaluate Reverse Polish Notation||
+|Evaluate Reverse Polish Notation|Accepted|
 |Max Points on a Line|Accepted|
 |Sort List|Accepted|
 |Insertion Sort List|Accepted|
