@@ -1,3 +1,5 @@
+Total: 150, Solved: 150
+
 |Problem|Status|
 |-------|------|
 |Evaluate Reverse Polish Notation|Accepted|
