@@ -1,4 +1,4 @@
-Total: 178, Solved: 178
+Total: 320, Solved: 195
 
 |#|Problem|Status|
 |-------|-------|------|
@@ -157,26 +157,168 @@ Total: 178, Solved: 178
 |153|Find Minimum in Rotated Sorted Array|Accepted|
 |154|Find Minimum in Rotated Sorted Array II|Accepted|
 |155|Min Stack|Accepted|
-|156|Binary Tree Upside Down |Accepted|
-|157|Read N Characters Given Read4 |Accepted|
-|158|Read N Characters Given Read4 II - Call multiple times |Accepted|
-|159|Longest Substring with At Most Two Distinct Characters |Accepted|
+|156|Binary Tree Upside Down|Accepted|
+|157|Read N Characters Given Read4|Accepted|
+|158|Read N Characters Given Read4 II - Call multiple times|Accepted|
+|159|Longest Substring with At Most Two Distinct Characters|Accepted|
 |160|Intersection of Two Linked Lists|Accepted|
-|161|One Edit Distance |Accepted|
+|161|One Edit Distance|Accepted|
 |162|Find Peak Element|Accepted|
-|163|Missing Ranges |Accepted|
+|163|Missing Ranges|Accepted|
 |164|Maximum Gap|Accepted|
 |165|Compare Version Numbers|Accepted|
 |166|Fraction to Recurring Decimal|Accepted|
-|167|Two Sum II - Input array is sorted |Accepted|
+|167|Two Sum II - Input array is sorted|Accepted|
 |168|Excel Sheet Column Title|Accepted|
 |169|Majority Element|Accepted|
-|170|Two Sum III - Data structure design |Accepted|
+|170|Two Sum III - Data structure design|Accepted|
 |171|Excel Sheet Column Number|Accepted|
 |172|Factorial Trailing Zeroes|Accepted|
 |173|Binary Search Tree Iterator|Accepted|
 |174|Dungeon Game|Accepted|
+|175|Combine Two Tables||
+|176|Second Highest Salary||
+|177|Nth Highest Salary||
+|178|Rank Scores||
 |179|Largest Number|Accepted|
-|186|Reverse Words in a String II |Accepted|
+|180|Consecutive Numbers||
+|181|Employees Earning More Than Their Managers||
+|182|Duplicate Emails||
+|183|Customers Who Never Order||
+|184|Department Highest Salary||
+|185|Department Top Three Salaries||
+|186|Reverse Words in a String II|Accepted|
 |187|Repeated DNA Sequences|Accepted|
 |188|Best Time to Buy and Sell Stock IV|Accepted|
+|189|Rotate Array|Accepted|
+|190|Reverse Bits|Accepted|
+|191|Number of 1 Bits|Accepted|
+|192|Word Frequency||
+|193|Valid Phone Numbers||
+|194|Transpose File||
+|195|Tenth Line||
+|196|Delete Duplicate Emails||
+|197|Rising Temperature||
+|198|House Robber|Accepted|
+|199|Binary Tree Right Side View|Accepted|
+|200|Number of Islands|Accepted|
+|201|Bitwise AND of Numbers Range|Accepted|
+|202|Happy Number|Accepted|
+|203|Remove Linked List Elements|Accepted|
+|204|Count Primes|Accepted|
+|205|Isomorphic Strings|Accepted|
+|206|Reverse Linked List|Accepted|
+|207|Course Schedule|Accepted|
+|208|Implement Trie (Prefix Tree)|Accepted|
+|209|Minimum Size Subarray Sum|Accepted|
+|210|Course Schedule II|Accepted|
+|211|Add and Search Word - Data structure design|Accepted|
+|212|Word Search II||
+|213|House Robber II||
+|214|Shortest Palindrome||
+|215|Kth Largest Element in an Array||
+|216|Combination Sum III||
+|217|Contains Duplicate||
+|218|The Skyline Problem||
+|219|Contains Duplicate II||
+|220|Contains Duplicate III||
+|221|Maximal Square||
+|222|Count Complete Tree Nodes||
+|223|Rectangle Area||
+|224|Basic Calculator||
+|225|Implement Stack using Queues||
+|226|Invert Binary Tree||
+|227|Basic Calculator II||
+|228|Summary Ranges||
+|229|Majority Element II||
+|230|Kth Smallest Element in a BST||
+|231|Power of Two||
+|232|Implement Queue using Stacks||
+|233|Number of Digit One||
+|234|Palindrome Linked List||
+|235|Lowest Common Ancestor of a Binary Search Tree||
+|236|Lowest Common Ancestor of a Binary Tree||
+|237|Delete Node in a Linked List||
+|238|Product of Array Except Self||
+|239|Sliding Window Maximum||
+|240|Search a 2D Matrix II||
+|241|Different Ways to Add Parentheses||
+|242|Valid Anagram||
+|243|Shortest Word Distance||
+|244|Shortest Word Distance II||
+|245|Shortest Word Distance III||
+|246|Strobogrammatic Number||
+|247|Strobogrammatic Number II||
+|248|Strobogrammatic Number III||
+|249|Group Shifted Strings||
+|250|Count Univalue Subtrees||
+|251|Flatten 2D Vector||
+|252|Meeting Rooms||
+|253|Meeting Rooms II||
+|254|Factor Combinations||
+|255|Verify Preorder Sequence in Binary Search Tree||
+|256|Paint House||
+|257|Binary Tree Paths||
+|258|Add Digits||
+|259|3Sum Smaller||
+|260|Single Number III||
+|261|Graph Valid Tree||
+|262|Trips and Users||
+|263|Ugly Number||
+|264|Ugly Number II||
+|265|Paint House II||
+|266|Palindrome Permutation||
+|267|Palindrome Permutation II||
+|268|Missing Number||
+|269|Alien Dictionary||
+|270|Closest Binary Search Tree Value||
+|271|Encode and Decode Strings||
+|272|Closest Binary Search Tree Value II||
+|273|Integer to English Words||
+|274|H-Index||
+|275|H-Index II||
+|276|Paint Fence||
+|277|Find the Celebrity||
+|278|First Bad Version||
+|279|Perfect Squares||
+|280|Wiggle Sort||
+|281|Zigzag Iterator||
+|282|Expression Add Operators||
+|283|Move Zeroes||
+|284|Peeking Iterator||
+|285|Inorder Successor in BST||
+|286|Walls and Gates||
+|287|Find the Duplicate Number||
+|288|Unique Word Abbreviation||
+|289|Game of Life||
+|290|Word Pattern||
+|291|Word Pattern II||
+|292|Nim Game||
+|293|Flip Game||
+|294|Flip Game II||
+|295|Find Median from Data Stream||
+|296|Best Meeting Point||
+|297|Serialize and Deserialize Binary Tree||
+|298|Binary Tree Longest Consecutive Sequence||
+|299|Bulls and Cows||
+|300|Longest Increasing Subsequence||
+|301|Remove Invalid Parentheses||
+|302|Smallest Rectangle Enclosing Black Pixels||
+|303|Range Sum Query - Immutable||
+|304|Range Sum Query 2D - Immutable||
+|305|Number of Islands II||
+|306|Additive Number||
+|307|Range Sum Query - Mutable||
+|308|Range Sum Query 2D - Mutable||
+|309|Best Time to Buy and Sell Stock with Cooldown||
+|310|Minimum Height Trees||
+|311|Sparse Matrix Multiplication||
+|312|Burst Balloons||
+|313|Super Ugly Number||
+|314|Binary Tree Vertical Order Traversal||
+|315|Count of Smaller Numbers After Self||
+|316|Remove Duplicate Letters||
+|317|Shortest Distance from All Buildings||
+|318|Maximum Product of Word Lengths||
+|319|Bulb Switcher||
+|320|Generalized Abbreviation||
