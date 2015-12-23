@@ -213,7 +213,7 @@ Total: 320, Solved: 195
 |209|Minimum Size Subarray Sum|Accepted|
 |210|Course Schedule II|Accepted|
 |211|Add and Search Word - Data structure design|Accepted|
-|212|Word Search II||
+|212|Word Search II|Accepted|
 |213|House Robber II||
 |214|Shortest Palindrome||
 |215|Kth Largest Element in an Array||
