@@ -1,4 +1,4 @@
-Total: 320, Solved: 195
+Total: 320, Solved: 196
 
 |#|Problem|Status|
 |-------|-------|------|
