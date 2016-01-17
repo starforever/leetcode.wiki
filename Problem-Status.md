@@ -1,4 +1,4 @@
-Total: 320, Solved: 196
+Total: 320, Solved: 200
 
 |#|Problem|Status|
 |-------|-------|------|
@@ -214,10 +214,10 @@ Total: 320, Solved: 196
 |210|Course Schedule II|Accepted|
 |211|Add and Search Word - Data structure design|Accepted|
 |212|Word Search II|Accepted|
-|213|House Robber II||
-|214|Shortest Palindrome||
-|215|Kth Largest Element in an Array||
-|216|Combination Sum III||
+|213|House Robber II|Accepted|
+|214|Shortest Palindrome|Accepted|
+|215|Kth Largest Element in an Array|Accepted|
+|216|Combination Sum III|Accepted|
 |217|Contains Duplicate||
 |218|The Skyline Problem||
 |219|Contains Duplicate II||
